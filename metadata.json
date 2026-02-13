@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Display Controller",
+  "description": "A modular digital signage system with a centralized admin dashboard for controlling multiple remote display clients in real-time without SQL.",
+  "requestFramePermissions": []
+}
